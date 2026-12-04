@@ -30,9 +30,9 @@
 | [**Part-of-Speech-POS-Tagging**](https://github.com/ayshahasan2004/Part-of-Speech-POS-Tagging) | POS tagging on the Penn Treebank: data pipeline, models, and evaluation | Python, Jupyter |
 | [**Team-Task-Management-System**](https://github.com/ayshahasan2004/Team-Task-Management-System) | Task management web app for teams | Angular, TypeScript |
 | [**BackEnd-Project**](https://github.com/ayshahasan2004/BackEnd-Project) | REST backend service | Java, Maven |
-| [**AI-Based-Delivery-Route-Optimization-System**](https://github.com/ayshahasan2004/AI-Based-Delivery-Route-Optimization-System) | Delivery route optimization using AI techniques | AI / Search |
-| [**Image-Classification-using-ML-and-Neural-Networks**](https://github.com/ayshahasan2004/Image-Classification-using-ML-and-Neural-Networks) | Image classification comparing Naive Bayes, Decision Tree, and MLP | Python, ML |
-| [**Machine-Learning-Based-Software-Effort-Estimation**](https://github.com/ayshahasan2004/Machine-Learning-Based-Software-Effort-Estimation) | Research paper on ML models for estimating software effort | ML, Research |
+| [**AI-Based-Delivery-Route-Optimization-System**](https://github.com/ayshahasan2004/AI-Based-Delivery-Route-Optimization-System) | Assigns packages to vehicles under weight limits and urgency, comparing a Genetic Algorithm against Simulated Annealing | AI, GA, SA |
+| [**Image-Classification-using-ML-and-Neural-Networks**](https://github.com/ayshahasan2004/Image-Classification-using-ML-and-Neural-Networks) | Compares Naive Bayes, Decision Tree, and an MLP on 744 animal images (accuracy, F1, confusion matrices) | Python, scikit-learn |
+| [**realTime-_project-1-**](https://github.com/ayshahasan2004/realTime-_project-1-) | Multi-process simulation of a team furniture-moving competition using pipes, signals, and OpenMP, with a GUI viewer | C, IPC, OpenMP |
 
 ---
 
