@@ -1,8 +1,7 @@
-<h1 align="center">Hi, I'm Aysha 👋</h1>
+<h1 align="center">Hi, I'm Aysha </h1>
 
 <p align="center">
-  <b>Software Engineering student @ Birzeit University</b><br>
-  Backend · Applied AI/NLP · Embedded Systems
+  <b>Computer Engineering student @ Birzeit University</b><br>
 </p>
 
 <p align="center">
