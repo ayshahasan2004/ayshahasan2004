@@ -28,7 +28,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**Part-of-Speech-POS-Tagging**](https://github.com/ayshahasan2004/Part-of-Speech-POS-Tagging) | POS tagging on the Penn Treebank: data pipeline, models, and evaluation | Python, Jupyter |
-| [**Team-Task-Management-System**](https://github.com/ayshahasan2004/Team-Task-Management-System) | Task management web app for teams | Angular, TypeScript |
+| [**Team-Task-Management-System**](https://github.com/ayshahasan2004/Team-Task-Management-System) | Task management web app for teams | Angular, TypeScript ,Springboot |
 | [**BackEnd-Project**](https://github.com/ayshahasan2004/BackEnd-Project) | REST backend service | Java, Maven |
 | [**AI-Based-Delivery-Route-Optimization-System**](https://github.com/ayshahasan2004/AI-Based-Delivery-Route-Optimization-System) | Assigns packages to vehicles under weight limits and urgency, comparing a Genetic Algorithm against Simulated Annealing | AI, GA, SA |
 | [**Image-Classification-using-ML-and-Neural-Networks**](https://github.com/ayshahasan2004/Image-Classification-using-ML-and-Neural-Networks) | Compares Naive Bayes, Decision Tree, and an MLP on 744 animal images (accuracy, F1, confusion matrices) | Python, scikit-learn |
