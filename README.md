@@ -1,41 +1,60 @@
-<h1 align="center">hi 👋, i'm aysha hasan</h1>
-
-<h3 align="center">computer engineering student | developer </h3>
+<h1 align="center">Hi, I'm Aysha 👋</h1>
 
 <p align="center">
-  <a href="mailto:ayshamohamad560@gmail.com"><img src="https://img.shields.io/badge/ayshamohamad560@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <b>Software Engineering student @ Birzeit University</b><br>
+  Backend · Applied AI/NLP · Embedded Systems
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🌟 about me
+### About me
 
-- 🎓 computer engineering student at birzeit university
-- 📍 based in palestine
-- 🤖 interested in artificial intelligence & embedded systems
-- 🚀 passionate about building real-world projects
-
----
-
-### 💼 projects
-
-- 📊 graphics-based visualization of trees & graphs — data structures
-- 🪑 full-stack web app with sql database for a furniture store — database systems
-- 🧠 image classification using naive bayes, decision tree & mlp — machine learning
+- 🎓 Final-year student at Birzeit University, Palestine, graduating **February 2027**
+- 🛠️ Building backend services with **Java & Spring Boot**, and web apps with **Angular**
+- 🧠 Interested in **NLP and machine learning**, from classic models to neural networks
+- 🔌 Comfortable close to the hardware: **C**, **Verilog / SystemVerilog**, real-time systems
+- 🦾 Working on my graduation project: an **EMG-controlled prosthetic arm**
+- 🔎 Looking for a **junior software engineering role** (backend / full-stack)
 
 ---
 
-### 🛠️ tech stack
+### Featured projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| [**Part-of-Speech-POS-Tagging**](https://github.com/ayshahasan2004/Part-of-Speech-POS-Tagging) | POS tagging on the Penn Treebank: data pipeline, models, and evaluation | Python, Jupyter |
+| [**Team-Task-Management-System**](https://github.com/ayshahasan2004/Team-Task-Management-System) | Task management web app for teams | Angular, TypeScript |
+| [**BackEnd-Project**](https://github.com/ayshahasan2004/BackEnd-Project) | REST backend service | Java, Maven |
+| [**AI-Based-Delivery-Route-Optimization-System**](https://github.com/ayshahasan2004/AI-Based-Delivery-Route-Optimization-System) | Delivery route optimization using AI techniques | AI / Search |
+| [**Image-Classification-using-ML-and-Neural-Networks**](https://github.com/ayshahasan2004/Image-Classification-using-ML-and-Neural-Networks) | Image classification comparing Naive Bayes, Decision Tree, and MLP | Python, ML |
+| [**Machine-Learning-Based-Software-Effort-Estimation**](https://github.com/ayshahasan2004/Machine-Learning-Based-Software-Effort-Estimation) | Research paper on ML models for estimating software effort | ML, Research |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/machine learning-FF6F61?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/neural networks-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/decision tree-F59E0B?style=for-the-badge"/>
-</p>
+---
+
+### Tech stack
+
+**Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frameworks & tools**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Hardware & verification:** Verilog · SystemVerilog · LabVIEW · Arduino
+
+---
+
+<p align="center"><i>Always happy to talk about code, NLP, or prosthetics.</i></p>
